@@ -1,0 +1,339 @@
+{
+  "couple": {
+    "groomName": "Rahul",
+    "brideName": "Priya",
+    "groomFullName": "Rahul Rajesh Sharma",
+    "brideFullName": "Priya Amit Patel",
+    "tagline": "Two Souls, One Beautiful Journey",
+    "welcomeMessage": "We invite you to celebrate the union of two souls and the joining of two families.",
+    "blessingLine": "With the blessings of our elders",
+    "heroKicker": "Shubh Vivah",
+    "gateLine": "The wedding of",
+    "closingLine": "We await your gracious presence",
+    "hashtag": "#RahulWedsPriya"
+  },
+
+  "families": {
+    "groomParents": "Mr. Rajesh & Mrs. Sunita Sharma",
+    "brideParents": "Mr. Amit & Mrs. Kavita Patel",
+    "groomSideTitle": "The Groom's Family",
+    "brideSideTitle": "The Bride's Family",
+    "groomLabel": "The Groom",
+    "brideLabel": "The Bride",
+    "groomParentsLabel": "Son of",
+    "brideParentsLabel": "Daughter of",
+    "members": {
+      "groom": [
+        { "role": "Father of the Groom", "name": "Rajesh Sharma", "image": "assets/images/family-man.webp" },
+        { "role": "Mother of the Groom", "name": "Sunita Sharma", "image": "assets/images/family-woman.webp" },
+        { "role": "Brother of the Groom", "name": "Rohan Sharma", "image": "assets/images/family-man.webp" }
+      ],
+      "bride": [
+        { "role": "Father of the Bride", "name": "Amit Patel", "image": "assets/images/family-man.webp" },
+        { "role": "Mother of the Bride", "name": "Kavita Patel", "image": "assets/images/family-woman.webp" },
+        { "role": "Sister of the Bride", "name": "Nisha Patel", "image": "assets/images/family-woman.webp" }
+      ]
+    }
+  },
+
+  "wedding": {
+    "date": "2027-02-14",
+    "dateTime": "2027-02-14T19:00:00",
+    "displayDate": "14 February 2027",
+    "longDate": "Sunday 14 February, 2027",
+    "day": "Sunday",
+    "time": "7:00 PM onwards",
+    "countdownEnabled": true,
+    "scratchEnabled": true,
+    "scratchHint": "Scratch the card below to reveal it",
+    "scratchRevealLine": "We're Getting Married!",
+    "scratchFooter": "Save the date and join us in celebration",
+    "scratchInstruction": "Scratch to reveal our date"
+  },
+
+  "venue": {
+    "name": "The Grand Palace",
+    "address": "Baner Road, Pune, Maharashtra",
+    "city": "Pune",
+    "googleMapsUrl": "https://maps.google.com/?q=The+Grand+Palace+Pune",
+    "mapEmbedUrl": ""
+  },
+
+  "events": [
+    {
+      "name": "Haldi Ceremony",
+      "emoji": "🌼",
+      "date": "2027-02-12",
+      "displayDate": "12 Feb 2027",
+      "time": "10:00 AM",
+      "venue": "Sharma Residence",
+      "address": "12, Green Park, Pune, Maharashtra",
+      "note": "Family only",
+      "description": "Join us for a colourful celebration.",
+      "dressCode": "Yellow",
+      "image": "assets/images/gallery/haldi.jpg",
+      "enabled": true
+    },
+    {
+      "name": "Mehendi Ceremony",
+      "emoji": "🎨",
+      "date": "2027-02-13",
+      "displayDate": "13 Feb 2027",
+      "time": "4:00 PM",
+      "venue": "The Grand Lawns",
+      "address": "Baner Road, Pune, Maharashtra",
+      "note": "Ladies first",
+      "description": "An evening filled with music and beautiful memories.",
+      "dressCode": "Green & Gold",
+      "image": "assets/images/gallery/courtyard.jpg",
+      "enabled": true
+    },
+    {
+      "name": "Sangeet Night",
+      "emoji": "🎶",
+      "date": "2027-02-13",
+      "displayDate": "13 Feb 2027",
+      "time": "8:00 PM",
+      "venue": "The Grand Lawns",
+      "address": "Baner Road, Pune, Maharashtra",
+      "note": "Dance with us",
+      "description": "A night of music, dance and joyful madness.",
+      "dressCode": "Festive Indo-Western",
+      "image": "assets/images/gallery/lake.jpg",
+      "enabled": true
+    },
+    {
+      "name": "Wedding Ceremony",
+      "emoji": "💍",
+      "date": "2027-02-14",
+      "displayDate": "14 Feb 2027",
+      "time": "7:00 PM",
+      "venue": "The Grand Palace",
+      "address": "Baner Road, Pune, Maharashtra",
+      "note": "The main ceremony",
+      "description": "Join us as we begin our forever.",
+      "dressCode": "Traditional Formal",
+      "image": "assets/images/gallery/mandap.jpg",
+      "enabled": true
+    },
+    {
+      "name": "Reception",
+      "emoji": "🥂",
+      "date": "2027-02-15",
+      "displayDate": "15 Feb 2027",
+      "time": "7:00 PM",
+      "venue": "The Grand Palace",
+      "address": "Baner Road, Pune, Maharashtra",
+      "note": "Dinner & blessings",
+      "description": "Raise a glass to the newlyweds.",
+      "dressCode": "Formal",
+      "image": "assets/images/gallery/gate.jpg",
+      "enabled": true
+    }
+  ],
+
+  "story": [
+    {
+      "year": "2019",
+      "date": "March 2019",
+      "title": "We First Met",
+      "description": "A mutual friend's birthday party in Delhi — Rahul spilled chai on Priya's dupatta.",
+      "image": "assets/images/gallery/courtyard.jpg",
+      "focus": "50% 45%"
+    },
+    {
+      "year": "2021",
+      "date": "June 2021",
+      "title": "First Trip Together",
+      "description": "A weekend in Manali that turned into a week — neither of us wanted to come back.",
+      "image": "assets/images/gallery/lake.jpg",
+      "focus": "50% 40%"
+    },
+    {
+      "year": "2025",
+      "date": "December 2025",
+      "title": "The Proposal",
+      "description": "On a rooftop in Udaipur, under fairy lights, with both families secretly watching.",
+      "image": "assets/images/gallery/jharokha.jpg",
+      "focus": "50% 30%"
+    }
+  ],
+
+  "gallery": [
+    { "src": "assets/images/gallery/couple.jpg", "caption": "The Royal Couple", "focus": "50% 25%" },
+    { "src": "assets/images/gallery/courtyard.jpg", "caption": "The Palace Courtyard", "focus": "50% 50%" },
+    { "src": "assets/images/gallery/mandap.jpg", "caption": "The Wedding Mandap", "focus": "50% 45%" },
+    { "src": "assets/images/gallery/haldi.jpg", "caption": "Haldi Morning", "focus": "50% 50%" },
+    { "src": "assets/images/gallery/lake.jpg", "caption": "Lakeside Evening", "focus": "50% 55%" },
+    { "src": "assets/images/gallery/jharokha.jpg", "caption": "The Jharokha", "focus": "50% 35%" },
+    { "src": "assets/images/gallery/gate.jpg", "caption": "The Palace Gates", "focus": "50% 50%" }
+  ],
+
+  "venues": [
+    {
+      "celebration": "Haldi",
+      "venueName": "Sharma Residence",
+      "address": "12, Green Park, Pune, Maharashtra",
+      "date": "Thursday 12 February, 2027",
+      "time": "10:00 AM onwards",
+      "mapsUrl": "https://maps.google.com/?q=Green+Park+Pune",
+      "mapEmbedUrl": ""
+    },
+    {
+      "celebration": "Sangeet",
+      "venueName": "The Grand Lawns",
+      "address": "Baner Road, Pune, Maharashtra",
+      "date": "Saturday 13 February, 2027",
+      "time": "8:00 PM onwards",
+      "mapsUrl": "https://maps.google.com/?q=Baner+Road+Pune",
+      "mapEmbedUrl": ""
+    },
+    {
+      "celebration": "Wedding",
+      "venueName": "The Grand Palace",
+      "address": "Baner Road, Pune, Maharashtra 411045",
+      "date": "Sunday 14 February, 2027",
+      "time": "7:00 PM onwards",
+      "mapsUrl": "https://maps.google.com/?q=The+Grand+Palace+Pune",
+      "mapEmbedUrl": ""
+    }
+  ],
+
+  "rsvp": {
+    "enabled": true,
+    "eyebrow": "R&P",
+    "title": "Will you join us?",
+    "subtitle": "Kindly reply so we can keep a seat warm for you.",
+    "nameLabel": "Your name",
+    "namePlaceholder": "Full name",
+    "attendLabel": "Will you attend?",
+    "attendOptions": [
+      { "value": "accept", "label": "Joyfully accept", "hint": "We will be there" },
+      { "value": "decline", "label": "Regretfully decline", "hint": "With you in spirit" }
+    ],
+    "guestsLabel": "Number of guests",
+    "guestsHint": "Including you",
+    "guestCount": 5,
+    "messageLabel": "Blessings for the couple",
+    "messagePlaceholder": "Write a few words…",
+    "buttonLabel": "Send RSVP",
+    "sendToWhatsApp": true,
+    "successTitle": "Thank you!",
+    "successMessage": "Your response has been noted. We cannot wait to celebrate with you.",
+    "whatsappNumber": "+919876543210"
+  },
+
+  "wishes": {
+    "title": "Wishes Wall",
+    "subtitle": "A few words from the people we love",
+    "formTitle": "Leave a Wish",
+    "namePlaceholder": "Your name",
+    "relationPlaceholder": "How do you know us?",
+    "messagePlaceholder": "Your wish for the couple…",
+    "buttonLabel": "Post Wish",
+    "thankYou": "Your wish has been added to the wall.",
+    "items": [
+      {
+        "name": "Anjali Mehta",
+        "relation": "Priya's college friend",
+        "message": "So happy for you both! Wishing you a lifetime of love and laughter."
+      },
+      {
+        "name": "Vikram Singh",
+        "relation": "Rahul's cousin",
+        "message": "Finally! Can't wait to dance at your sangeet, bhai."
+      },
+      {
+        "name": "The Kapoor Family",
+        "relation": "Family friends",
+        "message": "May your journey together be as beautiful as your love story."
+      }
+    ]
+  },
+
+  "contacts": [
+    {
+      "name": "Rohan Sharma",
+      "role": "Groom's Brother",
+      "phone": "+919876543210",
+      "whatsapp": "+919876543210"
+    },
+    {
+      "name": "Nisha Patel",
+      "role": "Bride's Sister",
+      "phone": "+919876543211",
+      "whatsapp": "+919876543211"
+    }
+  ],
+
+  "contact": {
+    "groomPhone": "+919876543210",
+    "bridePhone": "+919876543211",
+    "whatsappNumber": "+919876543210"
+  },
+
+  "media": {
+    "backgroundMusic": "assets/music/wedding.mp3",
+    "heroImage": "assets/images/gallery/couple.jpg",
+    "introVideo": "assets/videos/intro.mp4",
+    "musicTitle": "Shehnai & Strings"
+  },
+
+  "settings": {
+    "showCountdown": true,
+    "showScratch": true,
+    "showVenues": true,
+    "showStory": true,
+    "showEvents": true,
+    "showGallery": true,
+    "showMap": true,
+    "showFamilyDetails": true,
+    "showMusic": true,
+    "showRSVP": true,
+    "showWishes": true,
+    "showContacts": true,
+    "showPetals": true
+  },
+
+  "labels": {
+    "tapToOpen": "Tap to open",
+    "saveTheDate": "Save the Date",
+    "reveal": "Reveal",
+    "themeName": "The Royal Gateway",
+    "introKicker": "Together with their families",
+    "countdownKicker": "Counting the moments",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "coupleKicker": "The Royal Couple",
+    "storyKicker": "Once upon a time",
+    "storyTitle": "Our Love Story",
+    "familyKicker": "With love and blessings",
+    "familyTitle": "Our Family",
+    "eventsKicker": "Days of celebration",
+    "eventsTitle": "The Royal Festivities",
+    "eventWord": "Event",
+    "dressCodeLabel": "Dress code",
+    "galleryKicker": "Moments to treasure",
+    "galleryTitle": "Royal Gallery",
+    "venuesKicker": "Where hearts unite",
+    "venuesTitle": "The Venues",
+    "joinUsAt": "Join us at",
+    "celebrationLabel": "Celebration",
+    "addressLabel": "Address",
+    "dateLabel": "Date",
+    "timeLabel": "Time",
+    "directionsLabel": "Get Directions",
+    "rsvpKicker": "Kindly respond",
+    "rsvpTitle": "RSVP",
+    "wishesKicker": "From our hearts to yours",
+    "contactKicker": "For any assistance",
+    "contactTitle": "Contact Us",
+    "callLabel": "Call",
+    "whatsappLabel": "WhatsApp",
+    "scrollLabel": "Scroll now",
+    "madeWith": "Made with",
+    "and": "&"
+  }
+}

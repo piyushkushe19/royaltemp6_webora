@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Rahul &amp; Priya — Wedding Invitation</title>
+  <meta name="description" content="Together with our families, we invite you to celebrate our wedding.">
+  <meta name="theme-color" content="#9e141e">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preload" href="assets/fonts/cinzel-decorative/latin-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/great-vibes/latin-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond/latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="is-locked">
+
+  <!-- ============ THE PALACE GATE ============ -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+    <div class="gate-stage">
+      <img class="gate-bg" src="assets/images/gate/peacock.webp" alt="Carved Rajasthani palace gate with peacocks">
+      <div class="gate-glow"></div>
+      <div class="gate-doors">
+        <img class="gate-door gate-door--left" src="assets/images/gate/peacock-left.webp" alt="">
+        <img class="gate-door gate-door--right" src="assets/images/gate/peacock-right.webp" alt="">
+      </div>
+    </div>
+    <div class="gate-vignette"></div>
+    <div class="gate-flash"></div>
+    <div class="gate-content">
+      <button class="gate-open" id="gateOpen" type="button" aria-label="Open the palace gates">
+        <span class="gate-rings" aria-hidden="true"><span></span><span></span></span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11"></path>
+          <path d="M12 10.5V4.5a1.5 1.5 0 0 1 3 0V11"></path>
+          <path d="M15 10.5V6.5a1.5 1.5 0 0 1 3 0V13"></path>
+          <path d="M9 11V9.5a1.5 1.5 0 0 0-3 0V14a6 6 0 0 0 6 6h1.5a5 5 0 0 0 5-5v-2"></path>
+        </svg>
+      </button>
+      <span class="gate-tap" data-bind="labels.tapToOpen">Tap to open</span>
+      <span class="gate-kicker" data-bind="couple.gateLine">The wedding of</span>
+      <p class="gate-names">
+        <span data-bind="couple.groomName">Rahul</span>
+        <span data-bind="labels.and">&amp;</span>
+        <span data-bind="couple.brideName">Priya</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- ============ AMBIENT PETALS ============ -->
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <main id="invitation">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="hero-sky-wrap" aria-hidden="true">
+        <img class="hero-sky" src="assets/images/hero-sky-1920.webp" alt="">
+        <div class="hero-wash"></div>
+        <div class="hero-haze"></div>
+        <div class="hero-fade"></div>
+      </div>
+      <div class="hero-names">
+        <p class="hero-kicker" data-bind="couple.heroKicker">Shubh Vivah</p>
+        <h1 class="hero-name" data-letters data-bind="couple.groomName">Rahul</h1>
+        <p class="hero-amp" aria-hidden="true">&amp;</p>
+        <h1 class="hero-name" data-letters data-bind="couple.brideName">Priya</h1>
+      </div>
+      <div class="hero-palace">
+        <div class="hero-palace-inner">
+          <img src="assets/images/grand-palace-1000.webp" alt="Grand Rajasthani palace at sunset">
+        </div>
+      </div>
+      <a class="hero-scroll" href="#intro">
+        <span data-bind="labels.scrollLabel">Scroll now</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg>
+      </a>
+    </section>
+
+    <!-- ============ SAVE THE DATE PLAQUE ============ -->
+    <section class="date-banner" id="dateBanner">
+      <div class="ornament" aria-hidden="true"><span>❖</span></div>
+      <div class="plaque" data-reveal>
+        <div class="plaque-inner">
+          <p class="plaque-kicker" data-bind="labels.saveTheDate">Save the Date</p>
+          <p class="plaque-date" data-bind="wedding.displayDate">14 February 2027</p>
+          <p class="plaque-meta"><span data-bind="wedding.day"></span> · <span data-bind="wedding.time"></span></p>
+        </div>
+        <span class="plaque-sheen" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- ============ INVITATION + COUNTDOWN ============ -->
+    <section class="intro" id="intro">
+      <img class="rosette" src="assets/images/jewel-rosette-520.webp" alt="" aria-hidden="true">
+      <div class="intro-copy">
+        <p class="eyebrow" data-bind="labels.introKicker">Together with their families</p>
+        <p class="intro-message" data-bind="couple.welcomeMessage"></p>
+      </div>
+      <div class="ornament" aria-hidden="true"><span>❖</span></div>
+      <div id="countdown-block">
+        <p class="countdown-title" data-bind="labels.countdownKicker">Counting the moments</p>
+        <div class="countdown" id="countdown" role="timer" aria-live="off"></div>
+      </div>
+    </section>
+
+    <!-- ============ SCRATCH THE DATE ============ -->
+    <section class="scratch" id="scratch">
+      <div class="scratch-head">
+        <h2 class="section-title" data-bind="labels.saveTheDate">Save the Date</h2>
+        <p data-bind="wedding.scratchHint"></p>
+      </div>
+      <div class="scratch-card" id="scratchCard">
+        <div class="scratch-under">
+          <p class="sc-eyebrow" data-bind="wedding.scratchRevealLine">We're Getting Married!</p>
+          <p class="sc-date" data-bind="wedding.displayDate"></p>
+          <p class="sc-time" data-bind="wedding.time"></p>
+          <p class="sc-day" data-bind="wedding.scratchFooter"></p>
+        </div>
+        <canvas id="scratchCanvas"></canvas>
+        <span class="scratch-hint" data-bind="wedding.scratchInstruction">Scratch to reveal our date</span>
+        <button class="scratch-reveal-btn" id="scratchReveal" type="button" data-bind="labels.reveal">Reveal</button>
+      </div>
+    </section>
+
+    <!-- ============ THE COUPLE ============ -->
+    <section class="section" id="couple">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="couple.blessingLine">With the blessings of our elders</p>
+          <h2 class="section-title" data-bind="labels.coupleKicker">The Royal Couple</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <div class="couple-grid">
+          <article class="couple-card" data-person="groom"></article>
+          <article class="couple-card" data-person="bride"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOVE STORY ============ -->
+    <section class="section" id="story">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="labels.storyKicker">Once upon a time</p>
+          <h2 class="section-title" data-letters data-bind="labels.storyTitle">Our Love Story</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <ol class="story-list" id="storyList"></ol>
+      </div>
+    </section>
+
+    <!-- ============ FAMILY ============ -->
+    <section class="section" id="family">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="labels.familyKicker">With love and blessings</p>
+          <h2 class="section-title" data-bind="labels.familyTitle">Our Family</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <div class="family-side">
+          <div class="family-heading"><h3 class="gold-shimmer" data-bind="families.groomSideTitle"></h3></div>
+          <div class="family-grid" id="familyGroom"></div>
+        </div>
+        <div class="family-side">
+          <div class="family-heading"><h3 class="gold-shimmer" data-bind="families.brideSideTitle"></h3></div>
+          <div class="family-grid" id="familyBride"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FESTIVITIES ============ -->
+    <section class="section" id="events">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="labels.eventsKicker">Days of celebration</p>
+          <h2 class="section-title" data-bind="labels.eventsTitle">The Royal Festivities</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="timeline-line" aria-hidden="true"><i id="timelineProgress"></i></div>
+          <div class="timeline-car" id="timelineCar" aria-hidden="true">
+            <img src="assets/images/timeline-car.webp" alt="">
+          </div>
+          <ul class="timeline-list" id="eventsList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="section-head">
+        <p class="eyebrow" data-bind="labels.galleryKicker">Moments to treasure</p>
+        <h2 class="section-title" data-letters data-bind="labels.galleryTitle">Royal Gallery</h2>
+        <div class="ornament" aria-hidden="true"><span>❖</span></div>
+      </div>
+      <div class="gallery-stage" id="galleryStage">
+        <div class="gallery-track" id="galleryTrack">
+          <div class="gallery-spacer" aria-hidden="true"></div>
+        </div>
+        <div class="gallery-label">
+          <p id="galleryCaption">The Royal Couple</p>
+          <span id="galleryCounter">01 / 07</span>
+        </div>
+        <div class="gallery-progress" aria-hidden="true"><i id="galleryBar"></i></div>
+        <div class="gallery-controls">
+          <button class="gbtn" id="galleryPrev" type="button" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+          </button>
+          <div class="gallery-thumbs" id="galleryThumbs"></div>
+          <button class="gbtn" id="galleryNext" type="button" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VENUES ============ -->
+    <section class="section" id="venues">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="labels.venuesKicker">Where hearts unite</p>
+          <h2 class="section-title" data-bind="labels.venuesTitle">The Venues</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <div class="venue-list" id="venueList"></div>
+      </div>
+    </section>
+
+    <!-- ============ RSVP ============ -->
+    <section class="section" id="rsvp">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="labels.rsvpKicker">Kindly respond</p>
+          <h2 class="section-title" data-bind="labels.rsvpTitle">RSVP</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <div class="rsvp-card">
+          <div class="rsvp-inner">
+            <div class="venue-border" aria-hidden="true"></div>
+            <div class="venue-border-inner" aria-hidden="true"></div>
+            <div class="rsvp-body">
+              <div class="rsvp-seal" id="rsvpSeal">R&amp;P</div>
+              <h3 class="rsvp-title" data-bind="rsvp.title">Will you join us?</h3>
+              <p class="rsvp-names"><span data-bind="couple.groomName"></span> &amp; <span data-bind="couple.brideName"></span></p>
+              <p class="rsvp-sub" data-bind="rsvp.subtitle"></p>
+              <form class="rsvp-form" id="rsvpForm" novalidate>
+                <div class="field">
+                  <label for="rsvpName" data-bind="rsvp.nameLabel">Your name</label>
+                  <input type="text" id="rsvpName" name="name" autocomplete="name" required data-bind-placeholder="rsvp.namePlaceholder">
+                </div>
+                <fieldset class="field" style="border:0;padding:0;margin:0;">
+                  <span class="field-label" data-bind="rsvp.attendLabel">Will you attend?</span>
+                  <div class="attend-grid" id="attendGrid"></div>
+                </fieldset>
+                <div class="field">
+                  <label for="rsvpGuests" data-bind="rsvp.guestsLabel">Number of guests</label>
+                  <select id="rsvpGuests" name="guests"></select>
+                </div>
+                <div class="field">
+                  <label for="rsvpMessage" data-bind="rsvp.messageLabel">Blessings for the couple</label>
+                  <textarea id="rsvpMessage" name="message" data-bind-placeholder="rsvp.messagePlaceholder"></textarea>
+                </div>
+                <button class="btn-gold rsvp-submit" type="submit" data-bind="rsvp.buttonLabel">Send RSVP</button>
+                <p class="form-note" id="rsvpNote" role="status"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WISHES ============ -->
+    <section class="section wishes" id="wishes">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="labels.wishesKicker">From our hearts to yours</p>
+          <h2 class="section-title" data-bind="wishes.title">Wishes Wall</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <div class="wish-list" id="wishList"></div>
+        <form class="wish-form" id="wishForm">
+          <h3 data-bind="wishes.formTitle">Leave a Wish</h3>
+          <div class="wish-row">
+            <div class="field">
+              <label for="wishName">Your name</label>
+              <input type="text" id="wishName" name="name" required data-bind-placeholder="wishes.namePlaceholder">
+            </div>
+            <div class="field">
+              <label for="wishRelation">How do you know us?</label>
+              <input type="text" id="wishRelation" name="relation" data-bind-placeholder="wishes.relationPlaceholder">
+            </div>
+          </div>
+          <div class="field">
+            <label for="wishMessage">Your wish</label>
+            <textarea id="wishMessage" name="message" required data-bind-placeholder="wishes.messagePlaceholder"></textarea>
+          </div>
+          <button class="btn-gold" type="submit" data-bind="wishes.buttonLabel">Post Wish</button>
+          <p class="form-note" id="wishNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="section-inner">
+        <div class="section-head">
+          <p class="eyebrow" data-bind="labels.contactKicker">For any assistance</p>
+          <h2 class="section-title" data-bind="labels.contactTitle">Contact Us</h2>
+          <div class="ornament" aria-hidden="true"><span>❖</span></div>
+        </div>
+        <div class="contact-grid" id="contactGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ CLOSING ============ -->
+    <section class="closing" id="closing">
+      <img class="closing-mandala" src="assets/images/blue-mandala-640.webp" alt="" aria-hidden="true">
+      <div class="closing-inner">
+        <img class="closing-rosette" src="assets/images/jewel-rosette-520.webp" alt="" aria-hidden="true">
+        <p class="closing-kicker" data-bind="couple.closingLine">We await your gracious presence</p>
+        <h2 class="closing-names">
+          <span data-bind="couple.groomName"></span>
+          <span aria-hidden="true">&amp;</span>
+          <span data-bind="couple.brideName"></span>
+        </h2>
+        <p class="closing-date" data-bind="wedding.longDate"></p>
+        <button class="closing-hashtag" id="hashtagBtn" type="button" title="Copy hashtag">
+          <span id="hashtagText"></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+            <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+          </svg>
+        </button>
+        <span class="sr-only" id="copyNote" role="status" aria-live="polite"></span>
+      </div>
+      <img class="closing-folk" src="assets/images/desert-folk-800.webp" alt="Rajasthani desert folk illustration">
+      <p class="credit"><span data-bind="labels.madeWith">Made with</span> <span aria-hidden="true">♥</span> · <span data-bind="labels.themeName">Webora Digitals</span></p>
+    </section>
+  </main>
+
+  <button class="music-btn" id="musicBtn" type="button" aria-label="Play background music" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle>
+    </svg>
+  </button>
+  <audio id="bgMusic" loop preload="none"></audio>
+
+  <script src="js/invitation.js" defer></script>
+</body>
+</html>
